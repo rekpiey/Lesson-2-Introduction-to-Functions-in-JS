@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <button onclick="add(12,43)">Add</button>
+    <p id="add"></p>
+
+    <button onclick="sub(5, 3)">Subtract</button>
+    <p id="subtract"></p>
+
+
+
+
+    <script>
+        function add(a, b){
+            document.getElementById("add").innerText = a + b;
+        }
+        var sub = function subtract(a, b){
+            document.write(a - b);
+        }
+    </script>
+</body>
+</html>
